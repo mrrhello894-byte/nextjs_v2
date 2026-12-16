@@ -1,10 +1,12 @@
 import { configureStore } from '@reduxjs/toolkit'
 import { counterSlice } from '@/redux/features/counter/CounterSlice'
+import { cartSlice } from './features/cart/cartSlice'
 
 export const makeStore = () => {
   return configureStore({
     reducer: {
-        [counterSlice.reducerPath] : counterSlice.reducer
+        [counterSlice.reducerPath] : counterSlice.reducer,
+        [cartSlice.reducerPath] : cartSlice.reducer
     }
   })
 }
